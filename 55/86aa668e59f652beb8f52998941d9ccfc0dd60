@@ -1,0 +1,14 @@
+README.md
+  h_c71ddf610de49c 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5586aa668e59f652beb8f52998941d9ccfc0dd60",
+  "prompts": {},
+  "humans": {
+    "h_c71ddf610de49c": {
+      "author": "Jia Xuan Li <77560326+Jxl-s@users.noreply.github.com>"
+    }
+  }
+}
