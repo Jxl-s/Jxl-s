@@ -13,50 +13,33 @@ Based in **Montreal, Canada**. I’m interested in **distributed systems**, **AI
 
 ## 💼 Experience
 
-<div>
-  <img src="assets/meta.png" alt="Meta logo" width="52" align="left" hspace="14" vspace="4" />
-  <strong>Meta</strong><br />
-  <b>Production Engineer Intern</b><br />
-  <sub>Jun–Aug 2026 · Menlo Park, California, United States</sub>
-  <br clear="left" />
-  <p>Built a platform to automate graph database index sharding, retraining, and storage-tier optimization.</p>
-</div>
+### 🏢 Meta · Production Engineer Intern
+
+<sub>Jun 2026–Aug 2026 · 📍 Menlo Park, California, United States</sub>
+
+> Built a platform to automate graph database index sharding, retraining, and storage-tier optimization.
 
 <hr />
 
-<div>
-  <img src="assets/viggle.png" alt="Viggle logo" width="52" align="left" hspace="14" vspace="4" />
-  <strong>Viggle</strong><br />
-  <b>Member of Technical Staff Intern</b><br />
-  <sub>Sep 2025–May 2026 · Toronto, Ontario, Canada</sub>
-  <br clear="left" />
-  <p>Built a diffusion-model testing interface and video evaluation pipelines; contributed to a real-time fighting game with rollback netcode for synchronized multiplayer.</p>
-</div>
+### 🎮 Viggle · Member of Technical Staff Intern
+
+<sub>Sep 2025–May 2026 · 📍 Toronto, Ontario, Canada</sub>
+
+> Built a diffusion-model testing interface and video evaluation pipelines; contributed to a real-time fighting game with rollback netcode for synchronized multiplayer.
 
 <hr />
 
-<div>
-  <img src="assets/ndt-technologies.png" alt="NDT Technologies logo" width="52" align="left" hspace="14" vspace="4" />
-  <strong>NDT Technologies Inc.</strong><br />
-  <b>Software Developer Intern</b><br />
-  <sub>Jan–Sep 2024 · Montreal, Quebec, Canada</sub>
-  <br clear="left" />
-  <p>Built data visualizations and authentication, improved database performance, and supported network communication.</p>
-</div>
+### ⚡ NDT Technologies Inc. · Software Developer Intern
+
+<sub>Jan 2024–Sep 2024 · 📍 Montreal, Quebec, Canada</sub>
+
+> Built data visualizations and authentication, improved database performance, and supported network communication.
 
 ## ✨ Things I’ve built
 
-### 🦀 [luajoin](https://github.com/Jxl-s/luajoin)
-
-A fast Lua project bundler written in Rust. Joins source files into one bundle and supports JSON imports.
-
-### 🧠 [LeetWrite](https://github.com/Jxl-s/LeetWrite)
-
-Reverse LeetCode: explain what a piece of code does instead of writing it. Built solo in 24 hours; **2nd place at ConUHacks IX**.
-
-### 🖼️ [linkedin-frame](https://github.com/Jxl-s/linkedin-frame)
-
-A custom frame maker for LinkedIn profile pictures. Give your profile photo a frame that feels like yours.
+- 🦀 **[luajoin](https://github.com/Jxl-s/luajoin)** — Fast Lua project bundler written in Rust, with JSON import support.
+- 🧠 **[LeetWrite](https://github.com/Jxl-s/LeetWrite)** — Reverse LeetCode: explain code instead of writing it; built solo in 24 hours, **2nd place at ConUHacks IX**.
+- 🖼️ **[linkedin-frame](https://github.com/Jxl-s/linkedin-frame)** — Create custom frames for LinkedIn profile pictures.
 
 ## 🤝 Say hello
 
