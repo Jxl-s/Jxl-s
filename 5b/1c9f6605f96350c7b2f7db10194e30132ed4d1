@@ -1,0 +1,19 @@
+README.md
+  s_0e8ac95197e5c3::t_cb6e997f4adc3d 16,18,20,24,26-28,30,32,34,36,38,40-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5b1c9f6605f96350c7b2f7db10194e30132ed4d1",
+  "prompts": {},
+  "sessions": {
+    "s_0e8ac95197e5c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ea8-ef25-7710-b02d-882e2573d57c",
+        "model": "unknown"
+      },
+      "human_author": "Jia Xuan Li <77560326+Jxl-s@users.noreply.github.com>"
+    }
+  }
+}
