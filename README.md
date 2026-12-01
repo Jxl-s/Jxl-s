@@ -13,27 +13,9 @@ Based in **Montreal, Canada**. I’m interested in **distributed systems**, **AI
 
 ## 💼 Experience
 
-### 🏢 Meta · Production Engineer Intern
-
-<sub>Jun 2026–Aug 2026 · 📍 Menlo Park, California, United States</sub>
-
-> Built a platform to automate graph database index sharding, retraining, and storage-tier optimization.
-
-<hr />
-
-### 🎮 Viggle · Member of Technical Staff Intern
-
-<sub>Sep 2025–May 2026 · 📍 Toronto, Ontario, Canada</sub>
-
-> Built a diffusion-model testing interface and video evaluation pipelines; contributed to a real-time fighting game with rollback netcode for synchronized multiplayer.
-
-<hr />
-
-### ⚡ NDT Technologies Inc. · Software Developer Intern
-
-<sub>Jan 2024–Sep 2024 · 📍 Montreal, Quebec, Canada</sub>
-
-> Built data visualizations and authentication, improved database performance, and supported network communication.
+- <u>[**Meta**](https://www.meta.com/about/)</u> — *Production Engineer Intern* · **Jun 2026 – Aug 2026**<br>Built a platform to automate graph database index sharding, retraining, and storage-tier optimization.
+- <u>[**Viggle**](https://viggle.ai/)</u> — *Member of Technical Staff Intern* · **Sep 2025 – May 2026**<br>Built a diffusion-model testing interface and video evaluation pipelines; contributed to a real-time fighting game with rollback netcode for synchronized multiplayer.
+- <u>[**NDT Technologies Inc.**](https://www.ndt.ca/)</u> — *Software Developer Intern* · **Jan 2024 – Sep 2024**<br>Built data visualizations and authentication, improved database performance, and supported network communication.
 
 ## ✨ Things I’ve built
 
