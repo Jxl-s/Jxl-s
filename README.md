@@ -9,7 +9,9 @@
 
 ## A little about me
 
-Based in **Montreal, Canada**. I’m interested in **distributed systems**, **AI**, **Elixir**, and **3D on the web**—and I enjoy the craft of full-stack development and UI/UX along the way.
+Based in **Montreal, Canada**. I’m interested in **distributed systems**, **AI**, and **computer graphics** and I enjoy the craft of full-stack development and UI/UX along the way.
+
+In **August 2027**, I’m joing [Meta](https://www.meta.com/about/) full-time to work on distributed systems and infrastructure.
 
 ## 💼 Experience
 
